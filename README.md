@@ -6,7 +6,7 @@ Autonomous Driving AI · BEV Perception · Reinforcement Learning · NPU Kernel 
 
 I work on efficient perception, simulation and data generation, driving policies, and deployment on constrained hardware.
 
-**Portfolio** · [English](https://github.com/junwoomin/portfolio) · [한국어](https://github.com/junwoomin/portfolio/blob/main/docs/README_ko.md)  
+**Portfolio** · [English](https://github.com/junwoomin/portfolio) · [한국어](https://github.com/junwoomin/portfolio/blob/main/docs/README_ko.md) · [Notion portfolio · access required](https://app.notion.com/p/4295e838a145815da108f0a8fd7040ac)  
 **Email** · [kpwoomin@gmail.com](mailto:kpwoomin@gmail.com)
 
 [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/%EC%9A%B0%EB%AF%BC-%EC%A0%84-61277b372/)
