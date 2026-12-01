@@ -13,6 +13,8 @@ I work on efficient perception, simulation and data generation, driving policies
 
 ## Selected Publications
 
+[Full list of published papers and author order](docs/publications.md)
+
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, accepted November 17, 2026.  
   I handled the CARLA setup and the full perception pipeline, including data collection design and acquisition, BEV segmentation, and traffic-light perception.  
