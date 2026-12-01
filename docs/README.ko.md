@@ -13,6 +13,8 @@
 
 ## 대표 논문
 
+[출판 논문 전체 목록과 저자 순서](publications.md)
+
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, 2026년 11월 17일 게재 확정.  
   CARLA 실행 환경을 세팅하고, 인지 데이터 수집 방식 설계·취득부터 BEV 분할·신호등 인지까지 담당했습니다.  
