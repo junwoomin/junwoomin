@@ -6,7 +6,7 @@
 
 효율적인 인지 모델, 시뮬레이션과 데이터 생성, 주행 정책, 자원이 제한된 하드웨어에서의 배포를 연구합니다.
 
-**포트폴리오** · [English](https://github.com/junwoomin/portfolio) · [한국어](https://github.com/junwoomin/portfolio/blob/main/docs/README_ko.md)  
+**포트폴리오** · [English](https://github.com/junwoomin/portfolio) · [한국어](https://github.com/junwoomin/portfolio/blob/main/docs/README_ko.md) · [Notion 포트폴리오 · 열람 권한 필요](https://app.notion.com/p/4295e838a145815da108f0a8fd7040ac)  
 **이메일** · [kpwoomin@gmail.com](mailto:kpwoomin@gmail.com)
 
 [![LinkedIn](../assets/linkedin.svg)](https://www.linkedin.com/in/%EC%9A%B0%EB%AF%BC-%EC%A0%84-61277b372/)
