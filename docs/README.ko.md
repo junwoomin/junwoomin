@@ -13,32 +13,32 @@
 
 ## 대표 논문
 
-[출판 논문 전체 목록과 저자 순서](publications.md)
+[전체 논문·학회 발표와 저자 순서](publications.md)
 
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, 2026년 11월 17일 게재 확정.  
   CARLA 실행 환경을 세팅하고, 인지 데이터 수집 방식 설계·취득부터 BEV 분할·신호등 인지까지 담당했습니다.  
-  **† 공동 제1저자(동등 기여):** Yechan Park와 Woomin Jun은 이 연구에 동등하게 기여했습니다.
+  † 박예찬과 **전우민**은 공동 제1저자이며, 전우민의 기재 순서는 3명 중 두 번째입니다.
 
 - **[SAFE-Q: Safety-Aware End-to-End Driving Using CrossQ Deep Reinforcement Learning](https://doi.org/10.1109/JSEN.2025.3633658)**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *IEEE Sensors Journal*, 26(2), 2848–2855, 2026.  
   멀티태스크 인지, 안전을 고려한 지역 경유점, CrossQ 기반 주행 제어를 통합하고 CARLA에서 평가했습니다.  
-  **† 공동 저자(동등 기여):** Yechan Park와 Woomin Jun은 이 연구에 동등하게 기여했습니다.
+  † 박예찬과 **전우민**은 공동 제1저자이며, 전우민의 기재 순서는 3명 중 두 번째입니다.
 
 - **[A Comparative Study and Optimization of Camera-Based BEV Segmentation for Real-Time Autonomous Driving](https://doi.org/10.3390/s25072300)**  
-  **Woomin Jun**, Sungjin Lee · *Sensors*, 25(7), 2300, 2025.  
+  **Woomin Jun**, Sungjin Lee · 제1저자 (1/2) · *Sensors*, 25(7), 2300, 2025.  
   카메라 기반 BEV 분할 모델을 구현하고 FP16 경량화와 NVIDIA Jetson AGX Orin 추론 성능을 평가했습니다.
 
 - **[Performance Analysis of Cam-Lidar Fusion-Based BEV Segmentation in Weather and Day/Night Environments](https://doi.org/10.1109/ICCE63647.2025.10929954)**  
-  **Woomin Jun**, Pusik Park, Sungjin Lee · *IEEE ICCE*, 2025.  
+  **Woomin Jun**, Pusik Park, Sungjin Lee · 제1저자 (1/3) · *IEEE ICCE*, 2025.  
   날씨와 주야간 조건별로 카메라 단독과 카메라·LiDAR 융합의 BEV 분할 성능을 비교했습니다.
 
 - **[Synthetic Data Enhancement and Network Compression Technology of Monocular Depth Estimation for Real-Time Autonomous Driving System](https://doi.org/10.3390/s24134205)**  
-  **Woomin Jun**, Jisang Yoo, Sungjin Lee · *Sensors*, 24(13), 4205, 2024.  
+  **Woomin Jun**, Jisang Yoo, Sungjin Lee · 제1저자 (1/3) · *Sensors*, 24(13), 4205, 2024.  
   단안 깊이 추정을 위한 합성 데이터 증강과 모델 압축을 연구하고, NVIDIA Jetson AGX Orin에서 배포 성능을 평가했습니다.
 
 - **[Optimal Configuration of Multi-Task Learning for Autonomous Driving](https://doi.org/10.3390/s23249729)**  
-  **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · *Sensors*, 23(24), 9729, 2023.  
+  **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · 제1저자 (1/4) · *Sensors*, 23(24), 9729, 2023.  
   인지 정확도, 지연시간, 모델 크기를 함께 고려한 멀티태스크 구성과 최적화를 연구했습니다.
 
 ## 대표 프로젝트
