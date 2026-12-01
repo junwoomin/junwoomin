@@ -13,32 +13,32 @@ I work on efficient perception, simulation and data generation, driving policies
 
 ## Selected Publications
 
-[Full list of published papers and author order](docs/publications.md)
+[All papers, presentations, and author positions](docs/publications.md)
 
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, accepted November 17, 2026.  
   I handled the CARLA setup and the full perception pipeline, including data collection design and acquisition, BEV segmentation, and traffic-light perception.  
-  **† Equal contribution:** Yechan Park and Woomin Jun contributed equally to this work.
+  † Yechan Park and **Woomin Jun** are co-first authors. Jun is listed second of three.
 
 - **[SAFE-Q: Safety-Aware End-to-End Driving Using CrossQ Deep Reinforcement Learning](https://doi.org/10.1109/JSEN.2025.3633658)**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *IEEE Sensors Journal*, 26(2), 2848–2855, 2026.  
   Multi-task perception, safety-aware local waypoints, and CrossQ-based driving control evaluated in CARLA.  
-  **† Equal contribution:** Yechan Park and Woomin Jun contributed equally to this work.
+  † Yechan Park and **Woomin Jun** are co-first authors. Jun is listed second of three.
 
 - **[A Comparative Study and Optimization of Camera-Based BEV Segmentation for Real-Time Autonomous Driving](https://doi.org/10.3390/s25072300)**  
-  **Woomin Jun**, Sungjin Lee · *Sensors*, 25(7), 2300, 2025.  
+  **Woomin Jun**, Sungjin Lee · First author (1/2) · *Sensors*, 25(7), 2300, 2025.  
   Implemented camera-based BEV segmentation models and evaluated FP16 compression and inference on NVIDIA Jetson AGX Orin.
 
 - **[Performance Analysis of Cam-Lidar Fusion-Based BEV Segmentation in Weather and Day/Night Environments](https://doi.org/10.1109/ICCE63647.2025.10929954)**  
-  **Woomin Jun**, Pusik Park, Sungjin Lee · *IEEE ICCE*, 2025.  
+  **Woomin Jun**, Pusik Park, Sungjin Lee · First author (1/3) · *IEEE ICCE*, 2025.  
   Compared camera-only and camera–LiDAR fusion BEV segmentation across weather and day/night conditions.
 
 - **[Synthetic Data Enhancement and Network Compression Technology of Monocular Depth Estimation for Real-Time Autonomous Driving System](https://doi.org/10.3390/s24134205)**  
-  **Woomin Jun**, Jisang Yoo, Sungjin Lee · *Sensors*, 24(13), 4205, 2024.  
+  **Woomin Jun**, Jisang Yoo, Sungjin Lee · First author (1/3) · *Sensors*, 24(13), 4205, 2024.  
   Synthetic data augmentation and model compression for monocular depth estimation, with deployment evaluation on NVIDIA Jetson AGX Orin.
 
 - **[Optimal Configuration of Multi-Task Learning for Autonomous Driving](https://doi.org/10.3390/s23249729)**  
-  **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · *Sensors*, 23(24), 9729, 2023.  
+  **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · First author (1/4) · *Sensors*, 23(24), 9729, 2023.  
   Multi-task configuration and optimization balancing perception accuracy, latency, and model size.
 
 ## Selected Projects
