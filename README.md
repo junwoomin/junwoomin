@@ -13,12 +13,16 @@ I work on efficient perception, simulation and data generation, driving policies
 
 ## Selected Publications
 
-[All papers, presentations, and author positions](docs/publications.md)
+**21 published papers** (10 journal articles and 11 conference papers), **1 accepted journal article**, and **1 oral presentation**. [Full list with venues and author positions](docs/publications.md)
+
+### Accepted journal article
 
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, accepted November 17, 2026.  
   I handled the CARLA setup and the full perception pipeline, including data collection design and acquisition, BEV segmentation, and traffic-light perception.  
   † Yechan Park and **Woomin Jun** are co-first authors. Jun is listed second of three.
+
+### Published papers
 
 - **[SAFE-Q: Safety-Aware End-to-End Driving Using CrossQ Deep Reinforcement Learning](https://doi.org/10.1109/JSEN.2025.3633658)**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *IEEE Sensors Journal*, 26(2), 2848–2855, 2026.  
@@ -41,11 +45,15 @@ I work on efficient perception, simulation and data generation, driving policies
   **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · First author (1/4) · *Sensors*, 23(24), 9729, 2023.  
   Multi-task configuration and optimization balancing perception accuracy, latency, and model size.
 
+## Award
+
+**KICS Outstanding Paper Award (Korean-language journal)** · November 20, 2025. Woomin Jun and Sungjin Lee received the award for [Research on BEV Segmentation for Autonomous Driving](https://doi.org/10.7840/kics.2024.49.10.1345), published in 2024.
+
 ## Selected Projects
 
 | Project | Work and evidence | Stage / next focus |
 | --- | --- | --- |
-| **[Tenstorrent P100a](https://github.com/junwoomin/tenstorrent_p100a_project)** | TTNN VGG11 configuration and tuning, followed by dedicated ResNet bottleneck kernels using TT-Metalium. | Kernel development and experiment records. |
+| **[Tenstorrent P100a](https://github.com/junwoomin/tenstorrent_p100a_project)** | Tuned VGG11 with TTNN, then studied core partitioning, L1 buffers, and data movement for a 1×1 → 3×3 → 1×1 ResNet bottleneck in TT-Metalium. | [Recorded timings](https://github.com/junwoomin/tenstorrent_p100a_project/blob/main/projects/block/results/resnet50_layer_timing.json) for batch 8 at 256 × 256 were 17.89 ms with the custom block and 15.31 ms with TTNN alone. |
 | **[HBLR](https://github.com/junwoomin/HBLR)** | Analysis and correction of CARLA BEV ground-truth errors in lane markings, drivable areas, and road elevation. [Implementation](https://github.com/SungjinDavidLee/AGILEQ-Training/tree/main/data_gen). | Research module with visual comparisons and technical analysis. |
 | **[SDV](https://github.com/junwoomin/SDV)** | CARLA experiment UI for sensor configuration → data collection → model training → result inspection. The basic workflow ran during development. [UI demo](https://youtu.be/Y6UTaquOltg) · [FMTC map / four-LiDAR demo](https://youtu.be/UsxVp50MeAM). | Working prototype during development; further work planned on reproducibility and experiment integration. |
 | **[LRS — Low Resource Simulation](https://github.com/junwoomin/LRS)** | Lightweight 2D BEV simulation with vehicle dynamics, shared RL policy control of NPCs, multi-vehicle data collection, and an experimental PPO workflow. | Basic workflow ran during development; learning performance and data extraction throughput remain improvement priorities. |
