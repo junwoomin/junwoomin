@@ -13,12 +13,16 @@
 
 ## 대표 논문
 
-[전체 논문·학회 발표와 저자 순서](publications.md)
+**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편** · **구두 발표 1건**. [전체 논문·학회 발표와 저자 순서](publications.md)
+
+### 게재 승인
 
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, 2026년 11월 17일 게재 확정.  
   CARLA 실행 환경을 세팅하고, 인지 데이터 수집 방식 설계·취득부터 BEV 분할·신호등 인지까지 담당했습니다.  
   † 박예찬과 **전우민**은 공동 제1저자이며, 전우민의 기재 순서는 3명 중 두 번째입니다.
+
+### 출판 논문
 
 - **[SAFE-Q: Safety-Aware End-to-End Driving Using CrossQ Deep Reinforcement Learning](https://doi.org/10.1109/JSEN.2025.3633658)**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *IEEE Sensors Journal*, 26(2), 2848–2855, 2026.  
@@ -41,11 +45,15 @@
   **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · 제1저자 (1/4) · *Sensors*, 23(24), 9729, 2023.  
   인지 정확도, 지연시간, 모델 크기를 함께 고려한 멀티태스크 구성과 최적화를 연구했습니다.
 
+## 수상
+
+**한국통신학회 국내논문지 우수논문상** · 2025년 11월 20일. 전우민과 이성진이 2024년 발표한 [자율주행을 위한 BEV Segmentation에 관한 연구](https://doi.org/10.7840/kics.2024.49.10.1345)로 공동 수상했습니다.
+
 ## 대표 프로젝트
 
 | 프로젝트 | 수행 내용 및 근거 | 현재 단계 / 다음 과제 |
 | --- | --- | --- |
-| **[Tenstorrent P100a](https://github.com/junwoomin/tenstorrent_p100a_project)** | VGG11으로 기본 TTNN 구성과 튜닝을 확인한 뒤, TT-Metalium을 사용해 ResNet bottleneck 전용 커널을 개발했습니다. | 커널 개발 및 실험 기록 정리. |
+| **[Tenstorrent P100a](https://github.com/junwoomin/tenstorrent_p100a_project)** | TTNN에서 VGG11을 튜닝한 뒤, TT-Metalium으로 1×1 → 3×3 → 1×1 ResNet bottleneck의 코어 분할, L1 버퍼 구성, 데이터 이동을 실험했습니다. | 배치 8, 입력 해상도 256 × 256에서 커스텀 블록을 사용한 실행은 17.89 ms, TTNN 단독 실행은 15.31 ms로 [기록했습니다](https://github.com/junwoomin/tenstorrent_p100a_project/blob/main/projects/block/results/resnet50_layer_timing.json). |
 | **[HBLR](https://github.com/junwoomin/HBLR)** | CARLA BEV 정답 데이터의 차선, 주행 가능 영역, 도로 높이 오류를 분석하고 수정했습니다. [구현 코드](https://github.com/SungjinDavidLee/AGILEQ-Training/tree/main/data_gen). | 시각적 비교와 기술 분석을 포함한 연구 모듈. |
 | **[SDV](https://github.com/junwoomin/SDV)** | 센서 설정 → 데이터 수집 → 모델 학습 → 결과 확인을 지원하는 CARLA 실험 UI입니다. 개발 당시 기본 흐름이 동작했습니다. [UI 시연](https://youtu.be/Y6UTaquOltg) · [FMTC 지도 / LiDAR 4대 시연](https://youtu.be/UsxVp50MeAM). | 개발 당시 동작한 프로토타입으로, 재현성과 실험 통합을 개선할 계획입니다. |
 | **[LRS — Low Resource Simulation](https://github.com/junwoomin/LRS)** | 차량 동역학, 공유 강화학습 정책을 통한 NPC 제어, 다중 차량 데이터 수집, 실험적인 PPO 학습 흐름을 갖춘 경량 2D BEV 시뮬레이터입니다. | 개발 당시 기본 흐름이 동작했으며, 학습 성능과 데이터 추출 처리량 개선이 남아 있습니다. |
