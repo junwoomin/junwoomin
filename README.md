@@ -13,7 +13,7 @@ I work on efficient perception, simulation and data generation, driving policies
 
 ## Selected Publications
 
-**21 published papers** (10 journal articles and 11 conference papers) and **1 accepted journal article**. Of the 11 conference papers, all 8 IEEE ICCE papers were presented at the conference. I gave 6 oral presentations (3 in 2025 and 3 in 2024). [Full publication and presentation list](docs/publications.md)
+**21 published papers** (10 journal articles and 11 conference papers) and **1 accepted journal article**. Of 9 works presented at IEEE ICCE, Woomin Jun gave **6 oral presentations** (3 in 2025 and 3 in 2024). The proceedings include 5 of his talks and 3 papers presented by others. The proceedings status of his BEV transformation talk is unconfirmed. [Full publication and presentation list](docs/publications.md)
 
 ### Accepted journal article
 

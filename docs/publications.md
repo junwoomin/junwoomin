@@ -1,7 +1,7 @@
 # 전우민 · 논문과 학회 발표
 
-**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편**. 학술대회 논문집 11편 중 IEEE ICCE 논문 8편 모두 학회에서 발표됐습니다. 이 중 전우민이 직접 구두 발표한 논문은 **6편**(2025년 3편, 2024년 3편)입니다.  
-**21 published papers** (10 journal articles and 11 conference papers) and **1 accepted journal article**. All 8 IEEE ICCE papers were presented at the conference. Woomin Jun gave 6 oral presentations (3 in 2025 and 3 in 2024).
+**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편**. IEEE ICCE 발표 9건 중 전우민이 **6건을 직접 구두 발표**했습니다(2025년 3건, 2024년 3건). 직접 발표한 5편과 다른 발표자가 발표한 3편은 논문집에 실렸습니다. 직접 발표한 BEV 변환 연구 1건은 논문집 게재 여부가 확인되지 않았습니다.  
+**21 published papers** (10 journal articles and 11 conference papers) and **1 accepted journal article**. Of 9 works presented at IEEE ICCE, Woomin Jun gave **6 oral presentations** (3 in 2025 and 3 in 2024). The proceedings include 5 of his talks and 3 papers presented by others. The proceedings status of his BEV transformation talk is unconfirmed.
 
 | 저자 표기 | English | 이 목록에서의 의미 |
 | --- | --- | --- |
@@ -61,7 +61,9 @@
 
 <a name="icce-presentations"></a>
 
-## 국제 학회 논문집 · International conference proceedings (8)
+<a name="국제-학회-논문집--international-conference-proceedings-8"></a>
+
+## IEEE ICCE 학회 발표 · Conference presentations (9)
 
 <a name="구두-발표--oral-presentations-5"></a>
 
@@ -75,9 +77,9 @@
   **Woomin Jun**, Yun-Jea Won, Pusik Park, Kyungwon Chun, Sungjin Lee  
   **논문집**　2025 IEEE International Conference on Consumer Electronics (ICCE) · 제1저자 · 1/5. [DBLP](https://dblp.org/rec/conf/iccel/JunWPCL25)
 
-- **Strategic Application of Prompt Engineering in Multi-Modal Large Language Models**  
-  Minjun Son, **Woomin Jun**, Sungjin Lee  
-  **논문집**　2025 IEEE International Conference on Consumer Electronics (ICCE) · 제2저자 · 2/3. [DOI](https://doi.org/10.1109/ICCE63647.2025.10930109)
+- **Performance Analysis of Bird’s-Eye View Transformation for Image-Based Autonomous Driving**  
+  **Woomin Jun**, Yun-Jae Won, Sungjin Lee  
+  **발표**　2025 IEEE International Conference on Consumer Electronics (ICCE) · 제1저자 · 1/3 (발표 원고 기준). 논문집 게재 여부 미확인. / Oral presentation. Proceedings publication unconfirmed.
 
 - **Performance Analysis and Enhancement of Multi-Task Learning for Autonomous Driving**  
   **Woomin Jun**, Minjun Son, Sungjin Lee  
@@ -91,7 +93,11 @@
   Youngjae Cheong, **Woomin Jun**, Sungjin Lee  
   **논문집**　2024 IEEE International Conference on Consumer Electronics (ICCE) · 제2저자 · 2/3. [DBLP](https://dblp.org/rec/conf/iccel/CheongJL24)
 
-### 다른 발표자가 발표한 논문 · Papers presented by others (2)
+### 다른 발표자가 발표한 논문 · Papers presented by others (3)
+
+- **Strategic Application of Prompt Engineering in Multi-Modal Large Language Models**  
+  Minjun Son, **Woomin Jun**, Sungjin Lee  
+  **논문집**　2025 IEEE International Conference on Consumer Electronics (ICCE) · 제2저자 · 2/3. [DOI](https://doi.org/10.1109/ICCE63647.2025.10930109)
 
 - **Performance Analysis of Motion Planning for Outdoor Autonomous Delivery Robot**  
   Suhyun Jung, **Woomin Jun**, Taegeun Oh, Sungjin Lee  
