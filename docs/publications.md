@@ -1,7 +1,7 @@
 # 전우민 · 논문과 학회 발표
 
-**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편** · **구두 발표 5건**  
-**21 published papers** (10 journal articles and 11 conference papers), **1 accepted journal article**, and **5 oral presentations**. All five presentations correspond to papers listed in the international conference proceedings section.
+**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편**. 학술대회 논문집 11편 중 IEEE ICCE 논문 8편 모두 학회에서 발표됐습니다. 이 중 전우민이 직접 구두 발표한 논문은 **6편**(2025년 3편, 2024년 3편)입니다.  
+**21 published papers** (10 journal articles and 11 conference papers) and **1 accepted journal article**. All 8 IEEE ICCE papers were presented at the conference. Woomin Jun gave 6 oral presentations (3 in 2025 and 3 in 2024).
 
 | 저자 표기 | English | 이 목록에서의 의미 |
 | --- | --- | --- |
@@ -59,7 +59,13 @@
   **전우민**, 곽대원, 이성진  
   **게재지**　한국통신학회논문지 · 2023 · 제1저자 · 1/3. [DOI](https://doi.org/10.7840/kics.2023.48.9.1152)
 
+<a name="icce-presentations"></a>
+
 ## 국제 학회 논문집 · International conference proceedings (8)
+
+<a name="구두-발표--oral-presentations-5"></a>
+
+### 전우민 구두 발표 · Oral presentations by Woomin Jun (6)
 
 - **Performance Analysis of Cam-Lidar Fusion-Based BEV Segmentation in Weather and Day/Night Environments**  
   **Woomin Jun**, Pusik Park, Sungjin Lee  
@@ -84,6 +90,8 @@
 - **Performance Enhancement Using Data Augmentation of Point Cloud Based 3D Object Detection for Autonomous Driving**  
   Youngjae Cheong, **Woomin Jun**, Sungjin Lee  
   **논문집**　2024 IEEE International Conference on Consumer Electronics (ICCE) · 제2저자 · 2/3. [DBLP](https://dblp.org/rec/conf/iccel/CheongJL24)
+
+### 다른 발표자가 발표한 논문 · Papers presented by others (2)
 
 - **Performance Analysis of Motion Planning for Outdoor Autonomous Delivery Robot**  
   Suhyun Jung, **Woomin Jun**, Taegeun Oh, Sungjin Lee  
@@ -115,25 +123,3 @@
 - **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee  
   **게재 승인 학술지**　Robotics and Autonomous Systems (Elsevier) · 공동 제1저자 † (저자란 두 번째, 2/3). 2026년 11월 17일 게재 승인(저자 확인). [공동저자 연구 소개 · 저자 기여 표기](https://futurecar.or.kr/core/?cid=103&fidx=395&role=profileview)
-
-## 구두 발표 · Oral presentations (5)
-
-- **Performance Analysis of Cam-Lidar Fusion-Based BEV Segmentation in Weather and Day/Night Environments**  
-  **Woomin Jun**, Pusik Park, Sungjin Lee  
-  IEEE ICCE 2025 · [DOI](https://doi.org/10.1109/ICCE63647.2025.10929954)
-
-- **Performance Analysis of RL Based End-to-End Learning Technology for Autonomous Driving**  
-  **Woomin Jun**, Yun-Jea Won, Pusik Park, Kyungwon Chun, Sungjin Lee  
-  IEEE ICCE 2025 · [DBLP](https://dblp.org/rec/conf/iccel/JunWPCL25)
-
-- **Strategic Application of Prompt Engineering in Multi-Modal Large Language Models**  
-  Minjun Son, **Woomin Jun**, Sungjin Lee  
-  IEEE ICCE 2025 · [DOI](https://doi.org/10.1109/ICCE63647.2025.10930109)
-
-- **Performance Enhancement using Data Augmentation of Depth Estimation for Autonomous Driving**  
-  Jisang Yoo, **Woomin Jun**, Sungjin Lee  
-  IEEE ICCE 2024 · [DBLP](https://dblp.org/rec/conf/iccel/YooJL24)
-
-- **Performance Enhancement Using Data Augmentation of Point Cloud Based 3D Object Detection for Autonomous Driving**  
-  Youngjae Cheong, **Woomin Jun**, Sungjin Lee  
-  IEEE ICCE 2024 · [DBLP](https://dblp.org/rec/conf/iccel/CheongJL24)
