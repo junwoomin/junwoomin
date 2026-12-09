@@ -63,7 +63,7 @@
 2023년 12월 1일 · 동서울대학교 로버팀 · 팀 상금 20만 원. [수상 사진](https://github.com/junwoomin/portfolio/blob/main/assets/connected-mobility-special-award.webp)
 
 **동서울대학교 자율주행 경진대회 금상**  
-2022학년도 · 신산업분야 특화 선도전문대학 지원사업.
+2022년 11월 24일 · 신산업분야 특화 선도전문대학 지원사업.
 
 ## 대표 프로젝트
 

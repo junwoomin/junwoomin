@@ -63,7 +63,7 @@ October 30, 2024 · Dong Seoul University · Individual entry on GAN-based style
 December 1, 2023 · Team Rover, Dong Seoul University · Team prize of ₩200,000. [Award photo](https://github.com/junwoomin/portfolio/blob/main/assets/connected-mobility-special-award.webp)
 
 **Dong Seoul University Autonomous Driving Competition · Gold Award**  
-2022 academic year · Held under the university’s specialization program for emerging industries.
+November 24, 2022 · Held under the university’s specialization program for emerging industries.
 
 ## Selected Projects
 
