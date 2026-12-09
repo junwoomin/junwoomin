@@ -59,11 +59,15 @@
 **제1회 생성형 AI 기술 학습법 경진대회 동상**  
 2024년 10월 30일 · 동서울대학교 · GAN을 활용한 스타일 전이로 개인 수상. [대학 공식 결과](https://ctl.du.ac.kr/ko/community/review/view/196)
 
+<a href="https://github.com/junwoomin/portfolio/blob/main/assets/generative-ai-learning-bronze-2024.webp"><img src="https://raw.githubusercontent.com/junwoomin/portfolio/main/assets/generative-ai-learning-bronze-2024.webp" alt="2024년 생성형 AI 기술 학습법 경진대회 공식 결과표의 GAN 스타일 전이 개인 동상 기록" width="360"></a>
+
 **커넥티드 모빌리티 자율주행 경진대회 특별상**  
 2023년 12월 1일 · 동서울대학교 로버팀 · 팀 상금 20만 원. [수상 사진](https://github.com/junwoomin/portfolio/blob/main/assets/connected-mobility-special-award.webp)
 
 **동서울대학교 자율주행 경진대회 금상**  
 2022년 11월 24일 · 신산업분야 특화 선도전문대학 지원사업.
+
+<a href="https://github.com/junwoomin/portfolio/blob/main/assets/autonomous-driving-gold-2022.webp"><img src="https://raw.githubusercontent.com/junwoomin/portfolio/main/assets/autonomous-driving-gold-2022.webp" alt="2022년 동서울대학교 자율주행 경진대회 금상 시상식" width="480"></a>
 
 ## 대표 프로젝트
 
