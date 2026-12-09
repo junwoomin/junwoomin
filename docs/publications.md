@@ -1,7 +1,7 @@
 # 전우민 · 논문과 학회 발표
 
-**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편** · **구두 발표 1건**  
-**21 published papers** (10 journal articles and 11 conference papers), **1 accepted journal article**, and **1 oral presentation**. The publication count covers the first four sections.
+**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편** · **구두 발표 5건**  
+**21 published papers** (10 journal articles and 11 conference papers), **1 accepted journal article**, and **5 oral presentations**. All five presentations correspond to papers listed in the international conference proceedings section.
 
 | 저자 표기 | English | 이 목록에서의 의미 |
 | --- | --- | --- |
@@ -116,8 +116,24 @@
   Yechan Park†, **Woomin Jun†**, Sungjin Lee  
   **게재 승인 학술지**　Robotics and Autonomous Systems (Elsevier) · 공동 제1저자 † (저자란 두 번째, 2/3). 2026년 11월 17일 게재 승인(저자 확인). [공동저자 연구 소개 · 저자 기여 표기](https://futurecar.or.kr/core/?cid=103&fidx=395&role=profileview)
 
-## 구두 발표 · Oral presentation (1)
+## 구두 발표 · Oral presentations (5)
 
-- **Performance Analysis of Bird’s-Eye View Transformation for Image-Based Autonomous Driving**  
-  **Woomin Jun**, Yun-Jae Won, Sungjin Lee  
-  **발표처**　2025 IEEE International Conference on Consumer Electronics (ICCE) · 제1저자 · 1/3 (발표 원고 기준). 전우민이 본회의에서 구두로 발표했습니다. 논문집 게재 및 DOI는 미확인입니다. [연구실 발표 목록](https://modulabs.co.kr/papershop)
+- **Performance Analysis of Cam-Lidar Fusion-Based BEV Segmentation in Weather and Day/Night Environments**  
+  **Woomin Jun**, Pusik Park, Sungjin Lee  
+  IEEE ICCE 2025 · [DOI](https://doi.org/10.1109/ICCE63647.2025.10929954)
+
+- **Performance Analysis of RL Based End-to-End Learning Technology for Autonomous Driving**  
+  **Woomin Jun**, Yun-Jea Won, Pusik Park, Kyungwon Chun, Sungjin Lee  
+  IEEE ICCE 2025 · [DBLP](https://dblp.org/rec/conf/iccel/JunWPCL25)
+
+- **Strategic Application of Prompt Engineering in Multi-Modal Large Language Models**  
+  Minjun Son, **Woomin Jun**, Sungjin Lee  
+  IEEE ICCE 2025 · [DOI](https://doi.org/10.1109/ICCE63647.2025.10930109)
+
+- **Performance Enhancement using Data Augmentation of Depth Estimation for Autonomous Driving**  
+  Jisang Yoo, **Woomin Jun**, Sungjin Lee  
+  IEEE ICCE 2024 · [DBLP](https://dblp.org/rec/conf/iccel/YooJL24)
+
+- **Performance Enhancement Using Data Augmentation of Point Cloud Based 3D Object Detection for Autonomous Driving**  
+  Youngjae Cheong, **Woomin Jun**, Sungjin Lee  
+  IEEE ICCE 2024 · [DBLP](https://dblp.org/rec/conf/iccel/CheongJL24)

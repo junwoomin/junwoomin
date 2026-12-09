@@ -13,7 +13,7 @@ I work on efficient perception, simulation and data generation, driving policies
 
 ## Selected Publications
 
-**21 published papers** (10 journal articles and 11 conference papers), **1 accepted journal article**, and **1 oral presentation**. [Full list with venues and author positions](docs/publications.md)
+**21 published papers** (10 journal articles and 11 conference papers), **1 accepted journal article**, and **5 IEEE ICCE oral presentations** (3 in 2025 and 2 in 2024). All five papers are included in the conference-paper count. [Full list with venues and author positions](docs/publications.md)
 
 ### Accepted journal article
 
