@@ -45,6 +45,13 @@ I work on efficient perception, simulation and data generation, driving policies
   **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · First author (1/4) · *Sensors*, 23(24), 9729, 2023.  
   Multi-task configuration and optimization balancing perception accuracy, latency, and model size.
 
+## Associate degree
+
+**Dong Seoul University · Associate Degree in Engineering, Department of Electronic Engineering**
+
+- Second major · Convergence Major in Autonomous Driving Mobility (SPC: Perception, Decision-Making and Control)
+- Additional coursework · AI/Big Data Creative Convergence Track
+
 ## Awards
 
 **KICS Outstanding Paper Award (Korean-language journal)** · November 20, 2025. Woomin Jun and Sungjin Lee received the award for [Research on BEV Segmentation for Autonomous Driving](https://doi.org/10.7840/kics.2024.49.10.1345), published in 2024.
