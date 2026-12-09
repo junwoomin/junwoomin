@@ -45,9 +45,12 @@ I work on efficient perception, simulation and data generation, driving policies
   **Woomin Jun**, Minjun Son, Jisang Yoo, Sungjin Lee · First author (1/4) · *Sensors*, 23(24), 9729, 2023.  
   Multi-task configuration and optimization balancing perception accuracy, latency, and model size.
 
-## Award
+## Awards
 
 **KICS Outstanding Paper Award (Korean-language journal)** · November 20, 2025. Woomin Jun and Sungjin Lee received the award for [Research on BEV Segmentation for Autonomous Driving](https://doi.org/10.7840/kics.2024.49.10.1345), published in 2024.
+
+**Connected Mobility Autonomous Driving Competition · Special Award**  
+December 1, 2023 · Team Rover, Dong Seoul University · Team prize of ₩200,000. [Award photo](https://github.com/junwoomin/portfolio/blob/main/assets/connected-mobility-special-award.webp)
 
 ## Selected Projects
 
