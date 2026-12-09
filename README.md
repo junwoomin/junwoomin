@@ -49,8 +49,14 @@ I work on efficient perception, simulation and data generation, driving policies
 
 **KICS Outstanding Paper Award (Korean-language journal)** · November 20, 2025. Woomin Jun and Sungjin Lee received the award for [Research on BEV Segmentation for Autonomous Driving](https://doi.org/10.7840/kics.2024.49.10.1345), published in 2024.
 
+**First Generative AI Learning Methods Competition · Bronze Award**  
+October 30, 2024 · Dong Seoul University · Individual entry on GAN-based style transfer. [University results](https://ctl.du.ac.kr/ko/community/review/view/196)
+
 **Connected Mobility Autonomous Driving Competition · Special Award**  
 December 1, 2023 · Team Rover, Dong Seoul University · Team prize of ₩200,000. [Award photo](https://github.com/junwoomin/portfolio/blob/main/assets/connected-mobility-special-award.webp)
+
+**Dong Seoul University Autonomous Driving Competition · Gold Award**  
+2022 academic year · Held under the university’s specialization program for emerging industries.
 
 ## Selected Projects
 

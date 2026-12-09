@@ -49,8 +49,14 @@
 
 **한국통신학회 국내논문지 우수논문상** · 2025년 11월 20일. 전우민과 이성진이 2024년 발표한 [자율주행을 위한 BEV Segmentation에 관한 연구](https://doi.org/10.7840/kics.2024.49.10.1345)로 공동 수상했습니다.
 
+**제1회 생성형 AI 기술 학습법 경진대회 동상**  
+2024년 10월 30일 · 동서울대학교 · GAN을 활용한 스타일 전이로 개인 수상. [대학 공식 결과](https://ctl.du.ac.kr/ko/community/review/view/196)
+
 **커넥티드 모빌리티 자율주행 경진대회 특별상**  
 2023년 12월 1일 · 동서울대학교 로버팀 · 팀 상금 20만 원. [수상 사진](https://github.com/junwoomin/portfolio/blob/main/assets/connected-mobility-special-award.webp)
+
+**동서울대학교 자율주행 경진대회 금상**  
+2022학년도 · 신산업분야 특화 선도전문대학 지원사업.
 
 ## 대표 프로젝트
 
