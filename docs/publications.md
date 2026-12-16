@@ -1,7 +1,7 @@
 # 전우민 · 논문과 학회 발표
 
-**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편**. IEEE ICCE 발표 9건 중 전우민이 **6건을 직접 구두 발표**했습니다(2025년 3건, 2024년 3건). 직접 발표한 5편과 다른 발표자가 발표한 3편은 논문집에 실렸습니다. 직접 발표한 BEV 변환 연구 1건은 논문집 게재 여부가 확인되지 않았습니다.  
-**21 published papers** (10 journal articles and 11 conference papers) and **1 accepted journal article**. Of 9 works presented at IEEE ICCE, Woomin Jun gave **6 oral presentations** (3 in 2025 and 3 in 2024). The proceedings include 5 of his talks and 3 papers presented by others. The proceedings status of his BEV transformation talk is unconfirmed.
+**출판 22편**(학술지 11편, 학술대회 논문집 11편). IEEE ICCE 발표 9건 중 전우민이 **6건을 직접 구두 발표**했습니다(2025년 3건, 2024년 3건). 직접 발표한 5편과 다른 발표자가 발표한 3편은 논문집에 실렸습니다. 직접 발표한 BEV 변환 연구 1건은 논문집 게재 여부가 확인되지 않았습니다.  
+**22 published papers** (11 journal articles and 11 conference papers). Of 9 works presented at IEEE ICCE, Woomin Jun gave **6 oral presentations** (3 in 2025 and 3 in 2024). The proceedings include 5 of his talks and 3 papers presented by others. The proceedings status of his BEV transformation talk is unconfirmed.
 
 | 저자 표기 | English | 이 목록에서의 의미 |
 | --- | --- | --- |
@@ -12,9 +12,13 @@
 
 **굵은 이름**은 전우민이며, 2/3은 전체 저자 3명 중 두 번째를 뜻합니다. 출판 논문은 논문집·저널의 저자 순서를 따릅니다.
 
-**Woomin Jun** is in bold. The fraction gives his position in the byline. A dagger (†) marks equal first authorship.
+**Woomin Jun** is in bold (published as **Wumin Jun** on AGILE-Q). The fraction gives his position in the byline. A dagger (†) marks equal first authorship.
 
-## 국제 저널 · International journals (5)
+## 국제 저널 · International journals (6)
+
+- **[AGILE-Q: Attention-based CrossQ control with waypoint guidance for camera-only end-to-end driving](https://doi.org/10.1016/j.robot.2026.105880)**  
+  Yechan Park†, **Wumin Jun†**, Sungjin Lee  
+  *Robotics and Autonomous Systems* (Elsevier), 105880, 2026년 12월 · 공동 제1저자 (2/3). [DOI](https://doi.org/10.1016/j.robot.2026.105880) · [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S092188902600552X) · [공동저자 연구 소개](https://futurecar.or.kr/core/?cid=103&fidx=395&role=profileview)
 
 - **SAFE-Q: Safety-Aware End-to-End Driving Using CrossQ Deep Reinforcement Learning**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee  
@@ -123,9 +127,3 @@
   **논문집**　2023년도 한국통신학회 하계종합학술발표회 · 374–375쪽 · 제2저자 (2/6).  
   *Driving Area Detection and Route Planning Optimization Algorithm* — Sungjun Jang, **Woomin Jun**, Seonghyun Kim, Hanyoung Kim, Minjae Kim, Lee Seongjin. 논문집 374쪽에서 국문·영문 저자란 모두 전우민이 두 번째이며, 세 번째부터 다섯 번째 저자의 순서는 언어별로 다릅니다.  
   학회 프로그램 95쪽의 13A-P-22는 장성준, 김민재, 이성진, **전우민**, 김한영, 김성현 순서(4/6)로 기재합니다. [학회 프로그램](https://conf.kics.or.kr/2023s/downloadProgram?type=program#page=97)
-
-## 게재 승인 · Accepted for publication (1)
-
-- **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
-  Yechan Park†, **Woomin Jun†**, Sungjin Lee  
-  **게재 승인 학술지**　Robotics and Autonomous Systems (Elsevier) · 공동 제1저자 † (저자란 두 번째, 2/3). 2026년 11월 17일 게재 승인(저자 확인). [공동저자 연구 소개 · 저자 기여 표기](https://futurecar.or.kr/core/?cid=103&fidx=395&role=profileview)

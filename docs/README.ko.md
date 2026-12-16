@@ -13,16 +13,12 @@
 
 ## 대표 논문
 
-**출판 21편**(저널 10편, 학술대회 논문집 11편) · **게재 승인 1편**. IEEE ICCE 발표 9건 중 전우민이 **6건을 직접 구두 발표**했습니다(2025년 3건, 2024년 3건). 직접 발표한 5편과 다른 발표자가 발표한 3편은 논문집에 실렸습니다. 직접 발표한 BEV 변환 연구 1건은 논문집 게재 여부가 확인되지 않았습니다. [전체 논문·발표 목록](publications.md)
+**출판 22편**(학술지 11편, 학술대회 논문집 11편). IEEE ICCE 발표 9건 중 전우민이 **6건을 직접 구두 발표**했습니다(2025년 3건, 2024년 3건). 직접 발표한 5편과 다른 발표자가 발표한 3편은 논문집에 실렸습니다. 직접 발표한 BEV 변환 연구 1건은 논문집 게재 여부가 확인되지 않았습니다. [전체 논문·발표 목록](publications.md)
 
-### 게재 승인
-
-- **AGILE-Q: Attention-Based CrossQ Control with Waypoint Guidance for Camera-Only End-to-End Driving**  
-  Yechan Park†, **Woomin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, 2026년 11월 17일 게재 확정.  
+- **[AGILE-Q: Attention-based CrossQ control with waypoint guidance for camera-only end-to-end driving](https://doi.org/10.1016/j.robot.2026.105880)**  
+  Yechan Park†, **Wumin Jun†**, Sungjin Lee · *Robotics and Autonomous Systems*, 105880, 2026년 12월.  
   CARLA 실행 환경을 세팅하고, 인지 데이터 수집 방식 설계·취득부터 BEV 분할·신호등 인지까지 담당했습니다.  
   † 박예찬과 **전우민**은 공동 제1저자이며, 전우민의 기재 순서는 3명 중 두 번째입니다.
-
-### 출판 논문
 
 - **[SAFE-Q: Safety-Aware End-to-End Driving Using CrossQ Deep Reinforcement Learning](https://doi.org/10.1109/JSEN.2025.3633658)**  
   Yechan Park†, **Woomin Jun†**, Sungjin Lee · *IEEE Sensors Journal*, 26(2), 2848–2855, 2026.  
